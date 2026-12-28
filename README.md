@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0819-most-common-word](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0819-most-common-word/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1051-height-checker](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1051-height-checker/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1450-number-of-students-doing-homework-at-a-given-time/) | Easy |
@@ -145,6 +146,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0389-find-the-difference](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0389-find-the-difference/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1051-height-checker](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Nidhal10lab/leetcode-problems/tree/main/2164-sort-even-and-odd-indices-independently/) | Easy |
@@ -154,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0169-majority-element/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0819-most-common-word](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0819-most-common-word/) | Easy |
+| [1051-height-checker](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1051-height-checker/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -193,4 +196,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1051-height-checker](https://github.com/Nidhal10lab/leetcode-problems/tree/main/1051-height-checker/) | Easy |
 <!---LeetCode Topics End-->
