@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0014-longest-common-prefix](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0014-longest-common-prefix/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0043-multiply-strings](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0043-multiply-strings/) | Medium |
 | [0058-length-of-last-word](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0058-length-of-last-word/) | Easy |
 | [0125-valid-palindrome](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0009-palindrome-number/) | Easy |
+| [0043-multiply-strings](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0043-multiply-strings/) | Medium |
 | [0050-powx-n](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0050-powx-n/) | Medium |
 | [0066-plus-one](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0066-plus-one/) | Easy |
 | [0069-sqrtx](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0069-sqrtx/) | Easy |
@@ -106,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0043-multiply-strings/) | Medium |
 | [0258-add-digits](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0412-fizz-buzz/) | Easy |
 | [0682-baseball-game](https://github.com/Nidhal10lab/leetcode-problems/tree/main/0682-baseball-game/) | Easy |
